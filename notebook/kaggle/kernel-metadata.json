@@ -1,0 +1,15 @@
+{
+ "id": "haileycheng/the-bend-mirage-code-and-appendix",
+ "title": "The Bend Mirage: code and appendix",
+ "code_file": "the-bend-mirage.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": "false",
+ "enable_gpu": "false",
+ "enable_internet": "false",
+ "dataset_sources": [],
+ "competition_sources": [
+  "nfl-big-data-bowl-2027"
+ ],
+ "kernel_sources": []
+}

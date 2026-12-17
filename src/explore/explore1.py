@@ -1,0 +1,21 @@
+import pandas as pd, polars as pl
+pd.set_option("display.width", 250); pd.set_option("display.max_columns", 80); pd.set_option("display.max_rows", 300)
+pp = pl.read_parquet("cache/player_play.parquet")
+print(pp.shape); print(pp.columns)
+nn = pp.null_count().to_pandas().T; nn.columns=["nulls"]; nn["nonnull"]=len(pp)-nn["nulls"]; print(nn.to_string())
+print(pp.group_by("lined_up_position").len().sort("len", descending=True).to_pandas().T.to_string())
+g = pl.read_csv("data/nfl-big-data-bowl-2027/games.csv")
+pp = pp.join(g.select("game_id","season","season_type","week"), on="game_id", how="left")
+print(pp.group_by(["season","season_type"]).len().sort(["season","season_type"]).to_pandas().to_string())
+for c in ["route_ran","pass_result","coverage_assignment","team_coverage_type","offense_formation"]:
+    print(pp.group_by(c).len().sort("len", descending=True).head(30).to_pandas().T.to_string())
+print(pp.select(pl.col("nfl_id").n_unique()))
+for c in ["target","pressure_allowed","blitzing","in_motion_at_ball_snap"]:
+    print(c, pp[c].value_counts().to_pandas().to_string())
+print(pp.select(["separation_at_pass_forward","cushion","expected_yards_after_catch","yards_after_catch","player_get_off","time_to_pressure","peak_pressure_probability_allowed","dropback_duration","pass_rushers_encountered","time_to_pressure_allowed","quick_pressure","unblocked_pressure","sack","tackle"]).to_pandas().describe().round(3).to_string())
+print(pp.head(3).to_pandas().T.to_string())
+gt = pl.scan_parquet("cache/game_tracking_2024.parquet")
+print(gt.head(3).collect().to_pandas().to_string())
+print(gt.group_by("event").len().sort("len", descending=True).collect().to_pandas().to_string())
+pl_fr = gt.group_by(["game_id","play_id","nfl_id"]).len().collect()
+print(pl_fr["len"].describe())

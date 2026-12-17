@@ -1,0 +1,54 @@
+  m = sm.WLS(tr[y], sm.add_constant(tr[cols].astype(float)), weights=tr.snaps).fit()
+  m = sm.WLS(tr[y], sm.add_constant(tr[cols].astype(float)), weights=tr.snaps).fit()
+  m = sm.WLS(tr[y], sm.add_constant(tr[cols].astype(float)), weights=tr.snaps).fit()
+  m = sm.WLS(tr[y], sm.add_constant(tr[cols].astype(float)), weights=tr.snaps).fit()
+  m = sm.WLS(tr[y], sm.add_constant(tr[cols].astype(float)), weights=tr.snaps).fit()
+  m = sm.WLS(tr[y], sm.add_constant(tr[cols].astype(float)), weights=tr.snaps).fit()
+  m = sm.WLS(tr[y], sm.add_constant(tr[cols].astype(float)), weights=tr.snaps).fit()
+  m = sm.WLS(tr[y], sm.add_constant(tr[cols].astype(float)), weights=tr.snaps).fit()
+  m = sm.WLS(tr[y], sm.add_constant(tr[cols].astype(float)), weights=tr.snaps).fit()
+  m = sm.WLS(tr[y], sm.add_constant(tr[cols].astype(float)), weights=tr.snaps).fit()
+H1_edge_only {"n": 47, "beta": 0.036, "ci": [-0.211, 0.277], "p_perm": 0.794, "p_ols": 0.713, "raw_r": 0.18, "r2_full": 0.292, "r2_controls": 0.29}
+H2_edge_only {"n_players": 86, "n_snaps": 20133, "events": 1727, "odds_ratio": 1.015, "ci": [0.951, 1.082], "p": 0.66, "base_rate": 0.086}
+H1_interior_only {"n": 46, "beta": 0.088, "ci": [-0.108, 0.359], "p_perm": 0.521, "p_ols": 0.407, "raw_r": 0.316, "r2_full": 0.278, "r2_controls": 0.265}
+H2_interior_only {"n_players": 90, "n_snaps": 12874, "events": 870, "odds_ratio": 1.023, "ci": [0.924, 1.132], "p": 0.667, "base_rate": 0.068}
+H1_rookie {"n": 68, "beta": 0.085, "ci": [-0.008, 0.177], "p_perm": 0.192, "p_ols": 0.094, "raw_r": 0.381, "r2_full": 0.859, "r2_controls": 0.852}
+H2_rookie {"n_players": 93, "n_snaps": 14712, "events": 1021, "odds_ratio": 1.028, "ci": [0.932, 1.134], "p": 0.584, "base_rate": 0.069}
+H1_with_post {"n": 80, "beta": 0.044, "ci": [-0.093, 0.16], "p_perm": 0.51, "p_ols": 0.342, "raw_r": 0.363, "r2_full": 0.854, "r2_controls": 0.852}
+H2_with_post {"n_players": 97, "n_snaps": 34761, "events": 2770, "odds_ratio": 1.008, "ci": [0.956, 1.064], "p": 0.759, "base_rate": 0.08}
+H1_min25 {"n": 87, "beta": 0.038, "ci": [-0.095, 0.147], "p_perm": 0.548, "p_ols": 0.374, "raw_r": 0.398, "r2_full": 0.851, "r2_controls": 0.849}
+H1_min100 {"n": 68, "beta": 0.038, "ci": [-0.099, 0.158], "p_perm": 0.574, "p_ols": 0.431, "raw_r": 0.365, "r2_full": 0.859, "r2_controls": 0.857}
+H1_min200 {"n": 49, "beta": 0.04, "ci": [-0.119, 0.172], "p_perm": 0.569, "p_ols": 0.499, "raw_r": 0.368, "r2_full": 0.862, "r2_controls": 0.861}
+H1_plus_forty_pick {"n": 80, "beta": 0.066, "ci": [-0.049, 0.17], "p_perm": 0.348, "p_ols": 0.185, "raw_r": 0.364, "r2_full": 0.864, "r2_controls": 0.861}
+H1_pr_component {"n": 81, "beta": 0.052, "ci": [-0.042, 0.134], "p_perm": 0.369, "p_ols": 0.179, "raw_r": 0.358, "r2_full": 0.857, "r2_controls": 0.854}
+H2_pr_component {"n_players": 98, "n_snaps": 33176, "events": 2602, "odds_ratio": 0.994, "ci": [0.959, 1.031], "p": 0.761, "base_rate": 0.078}
+H1_hoop_component {"n": 74, "beta": -0.003, "ci": [-0.119, 0.151], "p_perm": 0.965, "p_ols": 0.954, "raw_r": 0.27, "r2_full": 0.847, "r2_controls": 0.847}
+H2_hoop_component {"n_players": 90, "n_snaps": 30649, "events": 2355, "odds_ratio": 1.045, "ci": [0.989, 1.105], "p": 0.119, "base_rate": 0.077}
+H1_stopwatch_three_cone {"n": 31, "beta": 0.237, "ci": [-0.226, 0.465], "p_perm": 0.175, "p_ols": 0.131, "raw_r": 0.643, "r2_full": 0.82, "r2_controls": 0.802}
+H2_stopwatch_three_cone {"n_players": 37, "n_snaps": 12392, "events": 899, "odds_ratio": 1.04, "ci": [0.878, 1.232], "p": 0.653, "base_rate": 0.073}
+H1_stopwatch_short_shuttle {"n": 32, "beta": 0.24, "ci": [-0.14, 0.501], "p_perm": 0.182, "p_ols": 0.088, "raw_r": 0.634, "r2_full": 0.809, "r2_controls": 0.786}
+H2_stopwatch_short_shuttle {"n_players": 38, "n_snaps": 11078, "events": 776, "odds_ratio": 1.088, "ci": [0.899, 1.316], "p": 0.386, "base_rate": 0.07}
+H1_stopwatch_forty {"n": 65, "beta": 0.05, "ci": [-0.184, 0.262], "p_perm": 0.698, "p_ols": 0.632, "raw_r": 0.718, "r2_full": 0.86, "r2_controls": 0.86}
+H2_stopwatch_forty {"n_players": 78, "n_snaps": 25812, "events": 2065, "odds_ratio": 1.253, "ci": [1.117, 1.405], "p": 0.0, "base_rate": 0.08}
+H1_stopwatch_ten_yd_split {"n": 65, "beta": 0.089, "ci": [-0.175, 0.273], "p_perm": 0.489, "p_ols": 0.349, "raw_r": 0.719, "r2_full": 0.862, "r2_controls": 0.86}
+H2_stopwatch_ten_yd_split {"n_players": 78, "n_snaps": 25812, "events": 2065, "odds_ratio": 1.149, "ci": [1.009, 1.307], "p": 0.036, "base_rate": 0.08}
+H1_stopwatch_ngs_athleticism_score {"n": 81, "beta": 0.068, "ci": [-0.042, 0.167], "p_perm": 0.283, "p_ols": 0.154, "raw_r": 0.084, "r2_full": 0.858, "r2_controls": 0.854}
+H2_stopwatch_ngs_athleticism_score {"n_players": 98, "n_snaps": 33176, "events": 2602, "odds_ratio": 1.07, "ci": [0.996, 1.149], "p": 0.063, "base_rate": 0.078}
+H1_stopwatch_vertical {"n": 72, "beta": -0.062, "ci": [-0.232, 0.109], "p_perm": 0.508, "p_ols": 0.416, "raw_r": 0.59, "r2_full": 0.853, "r2_controls": 0.851}
+H2_stopwatch_vertical {"n_players": 86, "n_snaps": 28633, "events": 2176, "odds_ratio": 1.133, "ci": [1.037, 1.237], "p": 0.005, "base_rate": 0.076}
+H1_stopwatch_broad_jump {"n": 70, "beta": 0.069, "ci": [-0.112, 0.294], "p_perm": 0.617, "p_ols": 0.494, "raw_r": 0.735, "r2_full": 0.854, "r2_controls": 0.853}
+H2_stopwatch_broad_jump {"n_players": 84, "n_snaps": 28218, "events": 2150, "odds_ratio": 1.231, "ci": [1.092, 1.388], "p": 0.001, "base_rate": 0.076}
+H1_bend_among_3cone_runners {"n": 30, "beta": 0.174, "ci": [-0.059, 0.36], "p_perm": 0.201, "p_ols": 0.12, "raw_r": 0.455, "r2_full": 0.82, "r2_controls": 0.8}
+H1_bend_among_no_3cone {"n": 50, "beta": -0.026, "ci": [-0.17, 0.124], "p_perm": 0.727, "p_ols": 0.609, "raw_r": 0.315, "r2_full": 0.892, "r2_controls": 0.891}
+H2_bend_among_no_3cone {"n_players": 61, "n_snaps": 20784, "events": 1703, "odds_ratio": 1.041, "ci": [0.987, 1.098], "p": 0.139, "base_rate": 0.082}
+H2_bend_among_3cone_runners {"n_players": 36, "n_snaps": 12223, "events": 894, "odds_ratio": 0.97, "ci": [0.884, 1.066], "p": 0.53, "base_rate": 0.073}
+link2_corner_to_pressure {"n": 81, "beta": 0.42, "ci": [-0.041, 0.962], "p_perm": 0.196, "p_ols": 0.094, "raw_r": 0.403, "r2_full": 0.305, "r2_controls": 0.278}
+H2_quick_pressure {"n_players": 97, "n_snaps": 33007, "events": 794, "odds_ratio": 0.953, "ci": [0.86, 1.056], "p": 0.359, "base_rate": 0.024}
+H2_sack {"n_players": 97, "n_snaps": 33007, "events": 380, "odds_ratio": 1.051, "ci": [0.95, 1.161], "p": 0.335, "base_rate": 0.012}
+H2_season_fe {"n_players": 97, "n_snaps": 33007, "events": 2597, "odds_ratio": 1.017, "ci": [0.967, 1.07], "p": 0.51, "base_rate": 0.079}
+H2_min50 {"n_players": 80, "n_snaps": 32572, "events": 2574, "odds_ratio": 1.019, "ci": [0.968, 1.072], "p": 0.474, "base_rate": 0.079}
+H1_outcome_burst {"n": 80, "beta": 0.034, "ci": [-0.038, 0.137], "p_perm": 0.575, "p_ols": 0.417, "raw_r": 0.406, "r2_full": 0.872, "r2_controls": 0.871}
+H1_outcome_s_max {"n": 80, "beta": 0.013, "ci": [-0.049, 0.078], "p_perm": 0.788, "p_ols": 0.69, "raw_r": 0.388, "r2_full": 0.931, "r2_controls": 0.931}
+H1_outcome_getoff {"n": 80, "beta": 0.039, "ci": [-0.11, 0.205], "p_perm": 0.724, "p_ols": 0.604, "raw_r": -0.281, "r2_full": 0.562, "r2_controls": 0.56}
+asymmetry {"n": 72, "r": 0.003, "ci": [-0.186, 0.214]}
+H3_corner_with_edge_share {"n": 80, "oos_r2_base": 0.828, "oos_r2_with_bend": 0.829, "delta": 0.0, "delta_ci": [-0.06, 0.049]}
